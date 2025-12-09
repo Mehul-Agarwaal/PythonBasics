@@ -1,0 +1,23 @@
+python code => Byte Code(mostly hidden) => python VM
+
+1. Compile to Byte code
+           low level & platform independent
+
+    byte code runs faster 
+    => .pyc -> compiled python(frozen binarics)
+
+    --pycache--
+    source change & Python Version
+        hello_mehul.cpython-312.pyc
+    ->Works only for imported files
+    ->Not for top level files
+
+Python Virtual Macine PVM
+     code loop to iterate byte code
+     run time engine
+     also known as python interpreter
+
+    Byte code is NOT machine code
+       python specific interpretation
+       cpython, jpython, IronPython, stackless, PyPy
+       
